@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emma's Dog Sitting</title>
+<meta name="claude:search" content="A personal website for an independent dog sitter in Toronto, opened from a QR code. A dog portrait stands in front of a giant Going away? headline on a concrete grey backdrop, followed by reasons to choose her, an about section, services with short descriptions, and a booking inquiry form that writes a text message to copy or send. Editorial, premium style in ivory, charcoal and dusty blue, like a boutique dog care studio site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, premium, personal; a boutique dog care studio, not an ad
+   IDEA: editorial cover: one giant word on concrete, the dog standing in front of it
+   PICTURE: Robin cut out on a concrete grey backdrop, HOME. set huge behind him
+   COLOUR and TYPE: ivory, concrete grey, charcoal, dusty blue accent; Archivo 900 + Inter Tight
+   LAYOUT: header, cover, rating + CTAs, why, about, services, inquiry form, contact; two columns on desktop */
+:root{color-scheme:light dark;--page:light-dark(#e9e7e2,#0f1012);--ivory:light-dark(#f7f5f0,#16171a);--ink:light-dark(#191919,#f1efea);--soft:light-dark(#5d5f63,#a9adb4);--line:light-dark(#e2ded6,#2a2c31);--blue:light-dark(#40577f,#9fb3d6);--sky:light-dark(#bbc7d8,#2f3b52);--field:light-dark(#ffffff,#1e2024)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--page);color:var(--ink);font:17px/1.6 "Inter Tight",system-ui,sans-serif;overflow-x:clip;padding:16px 12px 96px}
+h1,h2,h3{margin:0;line-height:1.1;text-wrap:balance;font-weight:600;letter-spacing:-.02em}
+.site{container-type:inline-size;max-width:440px;margin:0 auto;background:var(--ivory);border-radius:26px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.12)}
+.pad{padding:32px 24px}
+h2.sec{font-size:28px;margin-bottom:18px}
+.ic{width:24px;height:24px;fill:none;stroke:var(--blue);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="site">
+
+<style>
+.head{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 20px;background:#dad8d3}
+:root[data-theme=dark] .head{background:#202226}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .head{background:#202226}}
+.logo{display:flex;align-items:center;gap:8px;font-weight:600}
+.logo i{width:10px;height:10px;border-radius:50%;background:var(--blue)}
+.pill{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;background:var(--ink);color:var(--ivory);font-weight:600;font-size:15px;text-decoration:none}
+.pill:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+</style>
+<header class="head">
+  <span class="logo"><i></i>Emma Park</span>
+  <a class="pill" href="#book">Check Availability</a>
+</header>
+
+<style>
+.cover{position:relative;background:radial-gradient(90% 70% at 50% 35%,#e6e4df 0%,#d4d2cc 60%,#c6c3bc 100%);overflow:hidden;aspect-ratio:4/5}
+.cover::after{content:"";position:absolute;inset:auto 0 0 0;height:30%;background:linear-gradient(180deg,transparent,rgba(0,0,0,.06))}
+.word{position:absolute;left:0;right:0;top:8cqw;margin:0;text-align:center;font:900 clamp(46px,13.6cqw,118px)/.9 Archivo,Impact,sans-serif;letter-spacing:-.045em;white-space:nowrap;color:#76736d;user-select:none}
+.cover img{position:absolute;left:0;top:0;width:100%;height:auto;z-index:1}
+.cap{position:absolute;z-index:2;right:16px;bottom:14px;font-size:12.5px;color:#3d3f43;background:rgba(247,245,240,.82);padding:4px 10px;border-radius:999px}
+</style>
+<section class="cover" aria-label="Robin, my dog, on a grey backdrop">
+  <p class="word">Going away?</p>
+  <img src="robin-cut.webp" width="780" height="1040" alt="Robin, a black and white schnauzer type dog in a black harness">
+</section>
+
+<style>
+.intro h1{font-size:clamp(34px,9.6cqw,52px);letter-spacing:-.03em}
+.intro .sub{margin:0;font-size:24px;font-weight:600;letter-spacing:-.02em;color:var(--ink)}
+.rate{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:14px 0 0;font-weight:600}
+.stars{color:#ffbf1f;letter-spacing:1px;font-size:22px;text-shadow:0 1px 0 #e0a100}
+.rate b{font-size:18px}
+.rv{display:inline-flex;align-items:center;gap:6px;background:#e3f8ee;color:#00a35f;border-radius:999px;padding:4px 12px 4px 4px;font-weight:700;font-size:15px}
+.rv i{width:24px;height:24px;border-radius:50%;background:#00bd70;display:grid;place-items:center}
+.rv svg{width:14px;height:14px;fill:#fff}
+.rate small{color:var(--soft);font-weight:400;font-size:15px}
+.ctas{display:flex;gap:10px;margin-top:20px}.ctas .b{flex:1 1 0;padding:0 12px;white-space:nowrap}
+.b{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:999px;font:600 16px "Inter Tight",sans-serif;text-decoration:none;cursor:pointer;border:1.5px solid var(--ink)}
+.b.dark{background:var(--ink);color:var(--ivory)}
+.b.ghost{background:transparent;color:var(--ink)}
+.b svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.b:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px;padding-top:20px;border-top:1px solid var(--line)}
+.tags span{background:var(--sky);color:light-dark(#22324f,#e6ecf6);border-radius:999px;padding:6px 14px;font-size:15px;font-weight:500}
+</style>
+<section class="pad intro">
+  <h1 class="sub">Personalized dog care in Toronto.</h1>
+  <p class="rate"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><b>5.0</b><span class="rv"><i><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="9" r="2.3"/><circle cx="10" cy="5" r="2.3"/><circle cx="14" cy="5" r="2.3"/><circle cx="18" cy="9" r="2.3"/><path d="M12 10c3 0 6 4 6 7a3 3 0 0 1-3 3c-1.2 0-2-.6-3-.6s-1.8.6-3 .6a3 3 0 0 1-3-3c0-3 3-7 6-7z"/></svg></i>Rover</span></p>
+  <div class="ctas">
+    <a class="b dark" href="#book">Check Availability</a>
+    <a class="b ghost js-sms" href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>Text Emma</a>
+  </div>
+</section>
+
+<style>
+.why{display:grid;grid-template-columns:1fr 1fr;gap:20px 16px}
+.w .ic{width:26px;height:26px}
+.w h3{font-size:16px;margin:6px 0 2px;letter-spacing:-.01em}.w p{margin:0;color:var(--soft);font-size:15px;line-height:1.4}
+</style>
+<section class="pad" style="padding-top:8px">
+  <h2 class="sec">Why choose me?</h2>
+  <div class="why">
+    <div class="w"><svg class="ic" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><h3>Lifelong dog owner</h3><p>Puppies to seniors</p></div>
+    <div class="w"><svg class="ic" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.5c3 0 6 1.8 6 5.5"/></svg><h3>Two caring adults</h3><p>My fiancé is a nurse</p></div>
+    <div class="w"><svg class="ic" viewBox="0 0 24 24"><path d="M4 15v-3l2-4h12l2 4v3z"/><circle cx="8" cy="16" r="2"/><circle cx="16" cy="16" r="2"/></svg><h3>Car for vet visits</h3><p>Full Ontario G licence</p></div>
+    <div class="w"><svg class="ic" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4M9 15l2 2 4-4"/></svg><h3>Flexible schedule</h3><p>Fits your dog's routine</p></div>
+  </div>
+</section>
+
+<style>
+.about{display:grid;gap:20px}
+.about p{margin:0 0 14px;color:var(--soft)}
+.about p:last-child{color:var(--ink);font-weight:500}
+</style>
+<section class="pad" style="padding-top:8px">
+  <div class="about">
+    <h2 class="sec">About Emma</h2>
+    <div>
+      <p>I've had dogs throughout my life and have experience caring for puppies, adult dogs and senior dogs. My first dog lived to the age of 18, and my dog Robin, who is 9 years old, lives with my family in Korea.</p>
+      <p>As a student, I have a flexible schedule that lets me dedicate real time and attention to your dog. My fiancé 💍, who is a nurse, can also help with care.</p>
+      <p>I hold a full Ontario G driver's licence and have my own vehicle, so I can take your dog to a veterinary clinic if urgent care is needed.</p>
+      <p>I will care for your dog with the same love, patience and attention I give my own.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.svc{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+.s{border-top:2px solid var(--ink);padding:14px 0 4px}
+.s h3{font-size:21px}.s p{margin:6px 0 0;color:var(--soft);font-size:16px}
+.price{margin:18px 0 0;padding:14px 16px;border-radius:14px;background:var(--sky);color:light-dark(#22324f,#e6ecf6);font-size:16px}
+</style>
+<section class="pad" style="padding-top:8px">
+  <h2 class="sec">Services</h2>
+  <div class="svc">
+    <div class="s"><h3>Dog boarding</h3><p>Overnight stays in a comfortable home environment.</p></div>
+    <div class="s"><h3>Dog walking</h3><p>Personalized walks based on your dog's energy and routine.</p></div>
+    <div class="s"><h3>Home visits</h3><p>Feeding, companionship and care in your own home.</p></div>
+  </div>
+  <p class="price">Pricing varies based on your dog's age, size, care needs and booking dates. Message me for a quote.</p>
+</section>
+
+<style>
+.book{background:light-dark(#eceae4,#1b1c20)}
+.bk{display:grid;gap:22px}
+.lead{margin:-8px 0 18px;color:var(--soft)}
+fieldset{border:0;padding:0;margin:0 0 16px}
+legend,label{display:block;font-size:15px;font-weight:600;margin-bottom:6px}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg label{margin:0;display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--field);font-weight:500;cursor:pointer}
+.seg input:checked+label{background:var(--blue);border-color:var(--blue);color:#fff}
+.seg input:focus-visible+label{outline:3px solid var(--blue);outline-offset:2px}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.grid2>*{min-width:0}
+.f{margin-bottom:14px}
+input[type=text],input[type=date],input[type=time],select,textarea{display:block;width:100%;max-width:100%;min-width:0;min-height:48px;padding:10px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--field);color:var(--ink);font:16px "Inter Tight",sans-serif}
+textarea{min-height:96px;resize:vertical}
+input[type=date],input[type=time]{-webkit-appearance:none;appearance:none;padding:10px;line-height:26px;height:48px;text-align:left;overflow:hidden;font-size:16px;letter-spacing:-.01em}
+input[type=date]::-webkit-date-and-time-value,input[type=time]::-webkit-date-and-time-value{text-align:left;margin:0}
+input[type=date]::-webkit-calendar-picker-indicator,input[type=time]::-webkit-calendar-picker-indicator{margin-left:2px;padding:0}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px color-mix(in srgb,var(--blue) 25%,transparent)}
+.wl{display:block;font-size:16px;font-weight:600;color:var(--blue);margin:2px 0 6px}
+.when .f label{font-weight:500;color:var(--soft);font-size:14px}
+.prev{background:var(--field);border:1px solid var(--line);border-radius:18px;padding:18px}
+.prev h3{font-size:16px;margin-bottom:8px;color:var(--soft);font-weight:500}
+.msg{white-space:pre-wrap;font-size:16px;line-height:1.55;margin:0;min-height:8em}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.acts .b{flex:1 1 160px}
+.b.ok{background:var(--blue);border-color:var(--blue);color:#fff}
+.short{margin:14px 0 0;color:var(--soft);font-size:15px}
+</style>
+<section class="pad book" id="book">
+  <h2 class="sec">Check availability</h2>
+  <p class="lead">Fill this in and I'll write the message for you. Copy it or send it as a text.</p>
+  <div class="bk">
+    <form id="f" novalidate>
+      <fieldset>
+        <legend>Service</legend>
+        <div class="seg">
+          <input type="radio" name="svc" id="s1" value="Dog boarding" checked><label for="s1">Boarding</label>
+          <input type="radio" name="svc" id="s2" value="Dog walking"><label for="s2">Walking</label>
+          <input type="radio" name="svc" id="s3" value="Home visits"><label for="s3">Home visits</label>
+        </div>
+      </fieldset>
+      <div class="grid2">
+        <div class="f"><label for="name">Dog's name</label><input type="text" id="name" autocomplete="off"></div>
+        <div class="f"><label for="age">Age</label><input type="text" id="age" autocomplete="off" placeholder="e.g. 3 years"></div>
+      </div>
+      <div class="f"><label for="breed">Breed and size</label><input type="text" id="breed" autocomplete="off"></div>
+      <div class="when">
+        <span class="wl" id="l1">Drop-off</span>
+        <div class="grid2">
+          <div class="f"><label for="d1">Date</label><input type="date" id="d1"></div>
+          <div class="f"><label for="t1">Time</label><input type="time" id="t1" step="900"></div>
+        </div>
+        <span class="wl" id="l2">Pick-up</span>
+        <div class="grid2">
+          <div class="f"><label for="d2">Date</label><input type="date" id="d2"></div>
+          <div class="f"><label for="t2">Time</label><input type="time" id="t2" step="900"></div>
+        </div>
+      </div>
+      <div class="f"><label for="needs">Additional care needs</label><textarea id="needs" placeholder="Vaccinations, medication, allergies, how they are with other dogs and kids, habits"></textarea></div>
+    </form>
+    <div class="prev" aria-live="polite">
+      <h3>Your message</h3>
+      <p class="msg" id="msg"></p>
+      <div class="acts">
+        <button class="b dark" type="button" id="cpy">Copy message</button>
+        <a class="b ghost" id="sms" href="#contact">Text Emma</a>
+      </div>
+      <p class="short">Requests on short notice are subject to availability.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{background:#191919;color:#f1efea}
+.contact h2{font:900 clamp(40px,11cqw,64px)/.92 Archivo,Impact,sans-serif;letter-spacing:-.04em;color:#fff;margin:0 0 6px}
+.contact h2 span{color:#bbc7d8}
+.contact .base{margin:0 0 18px;color:#b4b6ba}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 0;border-top:1px solid #2e2e2e}
+.row:last-of-type{border-bottom:1px solid #2e2e2e}
+.row small{display:block;color:#9a9ca1;font-size:14px}
+.row a{display:block;font-weight:600;font-size:clamp(16px,4.8cqw,21px);color:#fff;text-decoration:none;overflow-wrap:anywhere}
+.cp{flex:none;display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 16px;border-radius:999px;border:0;background:#f1efea;color:#191919;font:600 15px "Inter Tight",sans-serif;cursor:pointer;transition:background .2s}
+.cp svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.cp.ok{background:#bbc7d8}
+.cp:focus-visible{outline:3px solid #bbc7d8;outline-offset:2px}
+.three{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:20px}
+.three a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:68px;border-radius:16px;background:#2a2a2a;color:#fff;text-decoration:none;font-weight:600;font-size:15px}
+.three svg{width:20px;height:20px;fill:none;stroke:#bbc7d8;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.three a:focus-visible{outline:3px solid #bbc7d8;outline-offset:2px}
+</style>
+<section class="pad contact" id="contact">
+  <h2>Let's meet<br>your dog<span>.</span></h2>
+  <p class="base">Based in Toronto</p>
+  <div class="row"><div><small>Text Emma</small><a class="js-sms js-num" href="#contact">Tap to show</a></div><button class="cp" id="cpn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/></svg><span>Copy</span></button></div>
+  <div class="three">
+    <a class="js-tel" href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call</a>
+    <a class="js-sms" href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>Text</a>
+  </div>
+</section>
+
+</div>
+
+<style>
+.dock{position:fixed;left:12px;right:12px;bottom:14px;z-index:20;display:flex;justify-content:center;transition:transform .25s,opacity .25s}
+.dock a{display:flex;align-items:center;justify-content:center;width:100%;max-width:416px;min-height:54px;border-radius:999px;background:var(--ink);color:var(--ivory);font-weight:600;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.dock.hide{transform:translateY(130%);opacity:0;pointer-events:none}
+</style>
+<div class="dock hide" id="dock"><a href="#book">Check Availability</a></div>
+
+<script>
+{
+  const $ = id => document.getElementById(id);
+  const P = (() => {
+    const k = [53, 52, 57, 52, 51, 57, 57, 54, 49, 52].reverse().map(c => String.fromCharCode(c)).join('');
+    return { e164: '+1' + k, show: k.slice(0, 3) + '-' + k.slice(3, 6) + '-' + k.slice(6) };
+  })();
+  for (const a of document.querySelectorAll('.js-sms')) a.href = 'sms:' + P.e164;
+  for (const a of document.querySelectorAll('.js-tel')) a.href = 'tel:' + P.e164;
+  for (const a of document.querySelectorAll('.js-num')) a.textContent = P.show;
+  const fmt = v => { if (!v) return ''; const [y, m, d] = v.split('-').map(Number); return new Date(y, m - 1, d).toLocaleDateString('en-CA', { month: 'short', day: 'numeric', year: 'numeric' }); };
+  function build() {
+    const svc = document.querySelector('input[name=svc]:checked').value;
+    const name = $('name').value.trim(), age = $('age').value.trim(), breed = $('breed').value.trim();
+    const boarding = svc === 'Dog boarding';
+    $('l1').textContent = boarding ? 'Drop-off' : 'Start';
+    $('l2').textContent = boarding ? 'Pick-up' : 'End';
+    const tm = v => { if (!v) return ''; const [h, m] = v.split(':').map(Number); const d = new Date(2000, 0, 1, h, m); return d.toLocaleTimeString('en-CA', { hour: 'numeric', minute: '2-digit' }); };
+    const at = (d, t) => [fmt($(d).value), tm($(t).value)].filter(Boolean).join(' at ');
+    const a = at('d1', 't1'), z = at('d2', 't2'), needs = $('needs').value.trim();
+    const l1 = boarding ? 'Drop-off' : 'Start', l2 = boarding ? 'Pick-up' : 'End';
+    const lines = [
+      `Hi Emma! I'm looking for ${svc.toLowerCase()} for my dog${name ? ' ' + name : ''}.`,
+      '',
+      `${l1}: ${a || 'to confirm'}`,
+      `${l2}: ${z || 'to confirm'}`,
+      `Dog: ${[name, age, breed].filter(Boolean).join(', ') || 'details to share'}`
+    ];
+    if (needs) lines.push(`Care needs: ${needs}`);
+    lines.push('', 'Are you available? Thank you!');
+    return lines.join('\n');
+  }
+  function render() {
+    const m = build();
+    $('msg').textContent = m;
+    $('sms').href = 'sms:' + P.e164 + '?&body=' + encodeURIComponent(m);
+  }
+  $('f').addEventListener('input', render);
+  $('f').addEventListener('change', render);
+  $('f').addEventListener('submit', e => e.preventDefault());
+  render();
+
+  async function copyTo(btn, text, label, labelEl) {
+    const el = labelEl || btn;
+    try { await navigator.clipboard.writeText(text); el.textContent = 'Copied'; btn.classList.add('ok'); }
+    catch (e) { el.textContent = 'Press and hold to copy'; }
+    setTimeout(() => { el.textContent = label; btn.classList.remove('ok'); }, 1800);
+  }
+  $('cpy').addEventListener('click', () => copyTo($('cpy'), build(), 'Copy message'));
+  const cpn = $('cpn'); cpn.addEventListener('click', () => copyTo(cpn, P.show, 'Copy', cpn.querySelector('span')));
+
+  const dock = $('dock');
+  const hero = document.querySelector('.intro .ctas'), book = $('book'), contact = $('contact');
+  const seen = new Set();
+  const io = new IntersectionObserver(es => {
+    for (const e of es) e.isIntersecting ? seen.add(e.target) : seen.delete(e.target);
+    const pastHero = hero.getBoundingClientRect().bottom < 0;
+    dock.classList.toggle('hide', !pastHero || seen.has(book) || seen.has(contact));
+  });
+  [hero, book, contact].forEach(el => io.observe(el));
+  addEventListener('scroll', () => {
+    const pastHero = hero.getBoundingClientRect().bottom < 0;
+    dock.classList.toggle('hide', !pastHero || seen.has(book) || seen.has(contact));
+  }, { passive: true });
+}
+</script>
+</body>
+</html>
