@@ -1,2 +1,2 @@
 /*
-  Content-Security-Policy: script-src 'self' 'sha256-jqBxbj5K1AsewuHml/Y53MgJ5zvbYqcThBt2hXmPnqg='
+  Content-Security-Policy: script-src 'sha256-jqBxbj5K1AsewuHml/Y53MgJ5zvbYqcThBt2hXmPnqg='
